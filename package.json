@@ -1,0 +1,29 @@
+{
+  "name": "arrangr-desktop",
+  "version": "1.0.0",
+  "description": "Arrangr Desktop App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Arrangr",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^40.8.0",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.arrangr.desktop",
+    "productName": "Arrangr",
+    "mac": {
+      "category": "public.app-category.productivity",
+      "icon": "icon.icns"
+    },
+    "dmg": {
+      "title": "Install Arrangr"
+    }
+  }
+}
